@@ -4,9 +4,9 @@
 
 ## 커밋 (사용자가 요청할 때만)
 
-- 아직 커밋 전(현재 커밋은 `add PRD` 하나). 사용자가 말하기 전에는 커밋하지 않는다.
+- 원격 `origin` = https://github.com/brownnest/weekly_work (비공개, main). 2026-11-26 첫 구축 커밋 `069b8e8` 푸시. 사용자가 말하기 전에는 커밋·푸시하지 않는다.
 - 커밋 시 루트 원본 `banner.png`를 반드시 포함한다(사용자 지시). `PRD.md` 삭제는 `PRD_stages.md`로 대체된 것이다.
-- 커밋 전에 `node qa/stage1_git_leak_check.mjs`로 실명·회사 이메일 유입이 0건인지 확인한다. 루트 `조직도.png`는 실명 포함 여부를 사용자에게 확인한 뒤 포함 여부를 정한다.
+- 커밋 전에 `node qa/stage1_git_leak_check.mjs`로 실명·회사 이메일 유입이 0건인지 확인한다. 루트 `조직도.png`는 커밋하지 않는다(사용자 지시, `.gitignore`).
 
 ## 기술 구성
 
