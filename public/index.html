@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>원익피앤이 경영관리본부 주간업무·일정관리</title>
+  <!-- 파비콘 파일이 없어 브라우저가 /favicon.ico를 요청하면 콘솔에 404가 남는다. 빈 아이콘으로 요청 자체를 막는다. -->
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/css/app.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+  <header class="site-header">
+    <!-- 공통 가로형 배너: 모든 화면(로그인 포함) 최상단, 본문과 같은 좌우 여백. 핵심가치는 이 배너 이미지 안에서만 표시한다.
+         banner-wide*.jpg: 왼쪽 '자유 소통 행복'+부제 패널과, 같은 창밖 배경(문구 제거본)을 좌우로 이어 붙인 띠(2560×160, 2배 5120×320).
+         banner-scene*.jpg: 인물 장면(문구·기둥 사인 제거본). 오른쪽 끝에 붙이고 왼쪽 가장자리를 배경과 자연스럽게 섞는다.
+         모두 /img/banner.jpg(기둥 사인을 나무 벽으로 지운 편집본)에서 합성했다(원본 banner.png 미사용). 배너를 누르면 첫 화면으로 이동한다. -->
+    <div class="banner" data-testid="banner">
+      <a class="banner__home" href="#/" data-testid="banner-home-link" aria-label="첫 화면으로" title="첫 화면으로">
+        <img class="banner__img" data-testid="banner-img"
+             src="/img/banner-wide.jpg"
+             srcset="/img/banner-wide.jpg 1x, /img/banner-wide@2x.jpg 2x"
+             width="2560" height="160"
+             alt="핵심가치 자유 소통 행복 — 자유, 소통, 행복이 넘치는 우리들의 업무 공간. 원익피앤이 직원들이 원익 로고가 걸린 사무실에서 함께 웃으며 업무를 논의하는 모습">
+        <img class="banner__scene" data-testid="banner-scene"
+             src="/img/banner-scene.jpg"
+             srcset="/img/banner-scene.jpg 1x, /img/banner-scene@2x.jpg 2x"
+             width="556" height="160" alt="">
+      </a>
+      <!-- 배너에는 사용자 표시를 두지 않는다(4단계 G6). 계정 전환은 #/login, 내 정보는 #/me 주소로 직접 연다. -->
+    </div>
+  </header>
+  <main id="main" class="container" tabindex="-1">
+    <noscript>이 화면을 사용하려면 브라우저에서 JavaScript를 허용해 주세요.</noscript>
+  </main>
+</body>
+</html>

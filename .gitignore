@@ -1,0 +1,20 @@
+# 실제 직원 명단(실명·회사 이메일) — 절대 커밋 금지
+employee_list.md
+
+# 로컬 DB·런타임 데이터
+data/*.db
+data/*.db-*
+*.sqlite
+
+# 의존성·환경·인증 정보
+node_modules/
+.env
+.env.*
+
+# 로그·임시
+*.log
+qa/out/
+.claude/settings.local.json
+
+# 조직도(실명 포함 가능) — 커밋 금지(사용자 지시)
+조직도.png
